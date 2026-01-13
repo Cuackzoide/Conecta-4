@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.banner {
+  background-color: darkblue;
+  color: white;
+  font-weight: bold;
+  padding: 15px;
+  text-align: center;
+}
+
+.score-board {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding: 20px;
+  font-size: 1.2em;
+  padding: 0.1vw 0 0.1vw 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.message {
+  border: 1px solid darkblue;
+  border-radius: 0.5vw;
+  padding: 5px;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: darkblue;
+}
+
+.tablero {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  gap: 5px;
+  width: 90vw;
+  max-width: 400px;
+  aspect-ratio: 7 / 6;
+  background-color: gray;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.fichero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.intento {
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+  background-color: #ddd;
+  transition: background-color 0.3s ease;
+  transform: translateY(0);
+}
+
+.jugador1 {
+  background-color: red;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.jugador2 {
+  background-color: blue;
+  box-shadow: 0 0 10px rgba(0, 0, 255, 0.5);
+}
+
+.rastreo {
+  opacity: 0.6;
+  transition: background-color 0.05s linear;
+  box-shadow: none;
+}
+
+.score-board {
+  display: flex;
+  flex-flow: row wrap-reverse;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  font-size: 1.2em;
+  font-weight: 500;
+}
+
+.score-j1 {
+  color: white;
+  background-color: red;
+  padding: 5px;
+  border: 1px solid red;
+  border-radius: 5px;
+}
+
+.score-j2 {
+  text-align: center;
+  color: white;
+  background-color: blue;
+  padding: 5px;
+  border: 1px solid blue;
+  border-radius: 5px;
+}
+
+.j1-turn {
+  color: red;
+  border-color: red;
+  text-shadow: 0 0 5px rgba(255, 0, 0, 0.4);
+  transition: color 0.3s ease;
+}
+
+.j2-turn {
+  color: blue;
+  border-color: blue;
+  text-shadow: 0 0 5px rgba(0, 0, 255, 0.4);
+  transition: color 0.3s ease;
+}
+
+.reset-btn,
+.reset-score-btn {
+  margin: 5px;
+  padding: 10px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.reset-btn:hover,
+.reset-score-btn:hover {
+  color: darkblue;
+  background-color: white;
+}
+
+a {
+  color: white;
+  font-style: italic;
+}
+
+@media (min-width: 768px) {
+  .tablero {
+    width: auto;
+    height: 80vh;
+    aspect-ratio: 7 / 6;
+    max-width: none;
+  }
+}
